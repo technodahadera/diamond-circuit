@@ -1,5 +1,5 @@
 # מבצע יהלום – סודות המעגל החשמלי
 
-[כניסה למשחק](https://technodahadera.github.io/diamond-circuit/) · [מצב מורה](https://technodahadera.github.io/diamond-circuit/?teacher) · [תלמידים](https://technodahadera.github.io/diamond-circuit/?student)
+[מצגת כיתתית](https://technodahadera.github.io/diamond-circuit/)
 
-חמש משימות חשמל לכיתה ג׳. המשחק פועל מקומית בכל דפדפן. רענון מאתחל את ההתקדמות.
+המורה מקרין ושואל, התלמידים עונים בעל פה. המורה חושף את התשובה ועובר לשקופית הבאה. באתגר הכיתה התלמידים בונים מעגלים בציוד מוחשי.
